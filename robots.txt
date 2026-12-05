@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pdf-merge-split-by-sheikhali.vercel.app/sitemap.xml
+Sitemap: https://pdf-merge-split-one.vercel.app/sitemap.xml
