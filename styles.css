@@ -307,6 +307,10 @@ html{scrollbar-width:thin;scrollbar-color:var(--primary) var(--bg-soft)}
 }
 @media(max-width:640px){
   .wrap{padding:0 16px}
+  /* Copyright bar: .foot-base-in also carries .wrap, whose mobile padding
+     (0 16px) kills its vertical padding — the footer text touches the
+     bottom edge (0px gap). Restore it like the QR fix. */
+  .foot-base-in{padding:18px 16px 32px}
   .panel{padding:20px 16px}
   .hero{padding:44px 0 22px}
   .mode-switch{flex-direction:column}
