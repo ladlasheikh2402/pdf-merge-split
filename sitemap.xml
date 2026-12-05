@@ -5,5 +5,9 @@
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://pdf-merge-split-by-sheikhali.vercel.app/og-image.jpg</image:loc>
+      <image:title>PDF merge & split by Sheikh Ali</image:title>
+    </image:image>
   </url>
 </urlset>
