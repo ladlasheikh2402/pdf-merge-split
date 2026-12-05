@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://pdf-merge-split-by-sheikhali.vercel.app/</loc>
     <lastmod>2026-12-05</lastmod>
@@ -7,7 +7,7 @@
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://pdf-merge-split-by-sheikhali.vercel.app/og-image.jpg</image:loc>
-      <image:title>PDF merge & split by Sheikh Ali</image:title>
+      <image:title>PDF merge &amp; split by Sheikh Ali</image:title>
     </image:image>
   </url>
 </urlset>
