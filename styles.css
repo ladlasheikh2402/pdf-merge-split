@@ -80,6 +80,8 @@ html{scrollbar-width:thin;scrollbar-color:var(--primary) var(--bg-soft)}
 .cta-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--grad);color:#fff;font-weight:800;font-size:.92rem;padding:10px 18px;border-radius:999px;box-shadow:0 10px 22px -10px rgba(5,150,105,.65);border:0;cursor:pointer}
 .cta-btn:hover{text-decoration:none;filter:brightness(1.06)}
 .menu-btn{display:none}
+.install-btn{background:var(--grad);border-color:transparent;color:#fff}
+.install-btn:hover{transform:translateY(-2px)}
 .install-btn.pms-reserve{visibility:hidden;pointer-events:none}
 
 /* ── Mobile drawer ── */
