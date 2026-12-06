@@ -106,10 +106,11 @@ try{var t=localStorage.getItem('pms_theme');if(t==='dark'||t==='light')document.
 
     <!-- ── Drop zone ── -->
     <div class="drop-zone" id="dropZone" tabindex="0" role="button" aria-label="Add PDF files">
-      <div class="dz-ico"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i></div>
+      <div class="dz-ico"><i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i></div>
       <div class="dz-text">
         <b id="dzTitle">Drop your PDFs here</b>
         <span id="dzSub">or click to browse — merge takes many files, split takes one</span>
+        <div class="dz-tags"><span class="dz-tag">PDF only</span><span class="dz-tag">100% in your browser</span><span class="dz-tag">No upload</span></div>
       </div>
       <span class="dz-btn"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add PDFs</span>
       <input type="file" id="fileInput" accept="application/pdf,.pdf" multiple hidden>

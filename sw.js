@@ -1,5 +1,5 @@
 /* PDF Merge & Split by Sheikh Ali — service worker (cache-first, same-origin only). */
-const CACHE_NAME = 'pdf-merge-split-v6';
+const CACHE_NAME = 'pdf-merge-split-v7';
 const PRECACHE = [
   './',
   'index.html',
