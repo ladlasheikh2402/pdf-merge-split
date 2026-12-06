@@ -81,7 +81,7 @@ html{scrollbar-width:thin;scrollbar-color:var(--primary) var(--bg-soft)}
 .cta-btn:hover{text-decoration:none;filter:brightness(1.06)}
 .menu-btn{display:none}
 .install-btn{background:var(--grad);border-color:transparent;color:#fff}
-.install-btn:hover{transform:translateY(-2px)}
+.install-btn:hover{transform:translateY(-2px);color:#fff;border-color:transparent}
 .install-btn.pms-reserve{visibility:hidden;pointer-events:none}
 
 /* ── Mobile drawer ── */
